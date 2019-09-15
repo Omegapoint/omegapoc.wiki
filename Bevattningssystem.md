@@ -1,4 +1,4 @@
-# Bevattningssystem
+# Sammanfattning
 Vi ska bygga ett bevattningssystem som är självreglerande, med minimal manuell påverkan. 
 
 # Arkitektur
