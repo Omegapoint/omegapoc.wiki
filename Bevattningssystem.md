@@ -56,6 +56,16 @@ Om vi får tid så vill vi även bygga:
 * API med bearer token i master-noden
 * Monitorering av systemet
 
+# Att köpa
+* 1 st 32GB microsd kort
+* 1 st microhdmi - hdmi sladd
+* 1 st raspberry pie 4
+* 5 st ESP32
+* Minst 2 blommor och krukor
+* Pump
+* Fuktsensor
+* Batterier och kontakter
+
 # Generellt
 * Kod finns på OPs github
 * Använder oss av issues på github för issue-tracking
