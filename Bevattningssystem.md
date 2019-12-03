@@ -15,6 +15,7 @@ Noderna och master kommunicerar via ett meddelande som innehåller:
 * NodId
 * Meddelandetyp
 * Data
+
 Där meddelandetyp och data kan vara t.ex. "pumpa", "5" eller "jordfuktighet", "7". Dvs meddelandetyp kan vara både sensormätning och action. Förslag på meddelande serialisering är protobuf.'
 
 Noder kan skicka: 
