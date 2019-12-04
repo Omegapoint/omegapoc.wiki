@@ -45,7 +45,9 @@ Nedan är egenskaper listade.
  
 ## Integritet mellan noderna
 <strike>* Parning - 6 digit pin (som sitter fysiskt på enheterna)</strike>
+
 2019-12-03: 
+
 Vi kör Just Works BLE parning
 
 <strike>TODO: Replyskydd</strike>
